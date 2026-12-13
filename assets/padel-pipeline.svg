@@ -12,31 +12,31 @@
   <path d="M412 230 H440 L460 150" stroke="#8A93A0" stroke-width="2.5" fill="none"/>
   <!-- entrada -->
   <rect x="20" y="110" width="130" height="80" rx="12" fill="#1A2029" stroke="#2B3340" stroke-width="2"/>
-  <text x="85" y="145" text-anchor="middle" font-size="16" font-weight="700" fill="#FFFFFF">Vídeo del</text>
-  <text x="85" y="167" text-anchor="middle" font-size="16" font-weight="700" fill="#FFFFFF">partido</text>
+  <text x="85" y="145" text-anchor="middle" font-size="16" font-weight="700" fill="#FFFFFF">Match</text>
+  <text x="85" y="167" text-anchor="middle" font-size="16" font-weight="700" fill="#FFFFFF">video</text>
   <!-- percepción -->
   <g font-size="15">
     <rect x="225" y="40" width="187" height="60" rx="12" fill="#1A2029" stroke="#41BDF5" stroke-width="2"/>
     <text x="318" y="66" text-anchor="middle" font-weight="700" fill="#FFFFFF">Audio</text>
-    <text x="318" y="87" text-anchor="middle" fill="#B8BEC7">golpes de pala</text>
+    <text x="318" y="87" text-anchor="middle" fill="#B8BEC7">racket hits</text>
     <rect x="225" y="120" width="187" height="60" rx="12" fill="#1A2029" stroke="#41BDF5" stroke-width="2"/>
-    <text x="318" y="146" text-anchor="middle" font-weight="700" fill="#FFFFFF">Jugadores</text>
-    <text x="318" y="167" text-anchor="middle" fill="#B8BEC7">YOLO11-pose · metros</text>
+    <text x="318" y="146" text-anchor="middle" font-weight="700" fill="#FFFFFF">Players</text>
+    <text x="318" y="167" text-anchor="middle" fill="#B8BEC7">YOLO11-pose · metres</text>
     <rect x="225" y="200" width="187" height="60" rx="12" fill="#1A2029" stroke="#41BDF5" stroke-width="2"/>
-    <text x="318" y="226" text-anchor="middle" font-weight="700" fill="#FFFFFF">Bola</text>
-    <text x="318" y="247" text-anchor="middle" fill="#B8BEC7">red tipo TrackNet</text>
+    <text x="318" y="226" text-anchor="middle" font-weight="700" fill="#FFFFFF">Ball</text>
+    <text x="318" y="247" text-anchor="middle" fill="#B8BEC7">TrackNet-style net</text>
   </g>
   <!-- decisión -->
   <rect x="485" y="105" width="157" height="90" rx="12" fill="#1A2029" stroke="#F5B841" stroke-width="2"/>
-  <text x="563" y="137" text-anchor="middle" font-size="16" font-weight="700" fill="#FFFFFF">Puntos y</text>
-  <text x="563" y="158" text-anchor="middle" font-size="16" font-weight="700" fill="#FFFFFF">marcador</text>
-  <text x="563" y="180" text-anchor="middle" font-size="13" fill="#B8BEC7">reglas del pádel</text>
+  <text x="563" y="137" text-anchor="middle" font-size="16" font-weight="700" fill="#FFFFFF">Points &amp;</text>
+  <text x="563" y="158" text-anchor="middle" font-size="16" font-weight="700" fill="#FFFFFF">score</text>
+  <text x="563" y="180" text-anchor="middle" font-size="13" fill="#B8BEC7">padel rules</text>
   <!-- salida -->
   <rect x="685" y="80" width="195" height="140" rx="12" fill="#3D2E0F" stroke="#F5B841" stroke-width="2"/>
-  <text x="782" y="118" text-anchor="middle" font-size="16" font-weight="700" fill="#F5B841">Resultado</text>
+  <text x="782" y="118" text-anchor="middle" font-size="16" font-weight="700" fill="#F5B841">Output</text>
   <g font-size="14" fill="#F2F4F7">
-    <text x="705" y="148">▸ vídeo solo con puntos</text>
-    <text x="705" y="172">▸ marcador encima</text>
-    <text x="705" y="196">▸ estadísticas + PDF</text>
+    <text x="705" y="148">▸ video with only points</text>
+    <text x="705" y="172">▸ score overlay</text>
+    <text x="705" y="196">▸ stats + PDF report</text>
   </g>
 </svg>

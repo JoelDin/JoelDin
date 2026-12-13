@@ -27,7 +27,7 @@
     <rect x="0" y="0" width="120" height="120" rx="14" fill="#232A35" stroke="#8A93A0" stroke-width="3"/>
     <text x="60" y="70" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#F5B841">IoT</text>
   </g>
-  <text x="60" y="118" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="54" font-weight="800" fill="#FFFFFF">Hola, soy Joel <tspan fill="#F5B841">_</tspan></text>
-  <text x="62" y="166" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="24" font-weight="500" fill="#C9CED6">Estudiante de Ingeniería Informática · USC</text>
-  <text x="62" y="222" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#F5B841" letter-spacing="1">CIBERSEGURIDAD IoT · EMBEBIDOS · REDES · CLOUD · VISIÓN POR COMPUTADOR</text>
+  <text x="60" y="118" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="54" font-weight="800" fill="#FFFFFF">Hi, I'm Joel <tspan fill="#F5B841">_</tspan></text>
+  <text x="62" y="166" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="24" font-weight="500" fill="#C9CED6">Computer Engineering student · University of Santiago de Compostela</text>
+  <text x="62" y="222" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#F5B841" letter-spacing="1">IoT SECURITY · EMBEDDED SYSTEMS · NETWORKING · CLOUD · COMPUTER VISION</text>
 </svg>
