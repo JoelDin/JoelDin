@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="900" height="562" viewBox="0 0 900 562" font-family="'JetBrains Mono','Fira Code','Cascadia Code',SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="15">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="900" height="606" viewBox="0 0 900 606" font-family="'JetBrains Mono','Fira Code','Cascadia Code',SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="15">
 <defs>
 <style>.cur{animation:b 1.1s steps(1) infinite}@keyframes b{50%{opacity:0}}</style></defs>
-<rect x="0.5" y="0.5" width="899" height="561" rx="12" fill="#1e1e2e" stroke="#313244"/>
+<rect x="0.5" y="0.5" width="899" height="605" rx="12" fill="#1e1e2e" stroke="#313244"/>
 <path d="M0.5 12.5 a12 12 0 0 1 12 -12 h875 a12 12 0 0 1 12 12 v24 h-899 z" fill="#181825"/>
 <circle cx="22" cy="19" r="6" fill="#f38ba8"/><circle cx="42" cy="19" r="6" fill="#f9e2af"/><circle cx="62" cy="19" r="6" fill="#a6e3a1"/>
 <text x="450.0" y="24" text-anchor="middle" font-size="13" fill="#6c7086">joeldin@github: ~</text>
@@ -22,10 +22,10 @@
 <text x="289" y="138" xml:space="preserve"><tspan fill="#89b4fa">Name</tspan><tspan fill="#cdd6f4">: </tspan><tspan fill="#cdd6f4">Joel Míguez Castelo</tspan></text>
 <text x="289" y="160" xml:space="preserve"><tspan fill="#89b4fa">Role</tspan><tspan fill="#cdd6f4">: </tspan><tspan fill="#cdd6f4">Computer Engineering student</tspan></text>
 <text x="289" y="182" xml:space="preserve"><tspan fill="#89b4fa">Uni</tspan><tspan fill="#cdd6f4">: </tspan><tspan fill="#cdd6f4">University of Santiago de Compostela</tspan></text>
-<text x="289" y="204" xml:space="preserve"><tspan fill="#89b4fa">Erasmus</tspan><tspan fill="#cdd6f4">: </tspan><tspan fill="#cdd6f4">Gdańsk University of Technology (9 months)</tspan></text>
+<text x="289" y="204" xml:space="preserve"><tspan fill="#89b4fa">Erasmus</tspan><tspan fill="#cdd6f4">: </tspan><tspan fill="#cdd6f4">Politechnika Gdańska (Poland)</tspan></text>
 <text x="289" y="226" xml:space="preserve"><tspan fill="#89b4fa">Location</tspan><tspan fill="#cdd6f4">: </tspan><tspan fill="#cdd6f4">Galicia, Spain</tspan></text>
-<text x="289" y="248" xml:space="preserve"><tspan fill="#89b4fa">Focus</tspan><tspan fill="#cdd6f4">: </tspan><tspan fill="#cdd6f4">IoT &amp; embedded security · Networking</tspan></text>
-<text x="289" y="270" xml:space="preserve"><tspan fill="#89b4fa">Also</tspan><tspan fill="#cdd6f4">: </tspan><tspan fill="#cdd6f4">Cloud (AWS) · Computer vision</tspan></text>
+<text x="289" y="248" xml:space="preserve"><tspan fill="#89b4fa">Focus</tspan><tspan fill="#cdd6f4">: </tspan><tspan fill="#cdd6f4">Cybersecurity · Embedded &amp; IoT · Systems · Networking</tspan></text>
+<text x="289" y="270" xml:space="preserve"><tspan fill="#89b4fa">Also</tspan><tspan fill="#cdd6f4">: </tspan><tspan fill="#cdd6f4">Cloud (AWS) · Docker · Computer vision · AI agents</tspan></text>
 <text x="289" y="292" xml:space="preserve"><tspan fill="#89b4fa">Languages</tspan><tspan fill="#cdd6f4">: </tspan><tspan fill="#cdd6f4">Galician · Spanish · English (B2)</tspan></text>
 <text x="289" y="314" xml:space="preserve"><tspan fill="#89b4fa">OS</tspan><tspan fill="#cdd6f4">: </tspan><tspan fill="#cdd6f4">Fedora Linux · Hyprland</tspan></text>
 <text x="289" y="336" xml:space="preserve"><tspan fill="#89b4fa">Shell</tspan><tspan fill="#cdd6f4">: </tspan><tspan fill="#cdd6f4">zsh</tspan></text>
@@ -42,5 +42,7 @@
 <text x="24" y="456" xml:space="preserve"><tspan fill="#a6adc8">I like learning by building things: from a wall-mounted ESP32 panel that</tspan></text>
 <text x="24" y="478" xml:space="preserve"><tspan fill="#a6adc8">runs my smart home fully offline, to a computer-vision tool that turns a</tspan></text>
 <text x="24" y="500" xml:space="preserve"><tspan fill="#a6adc8">padel match video into the points, the score and the stats.</tspan></text>
-<text x="24" y="522" xml:space="preserve"><tspan fill="#a6adc8">What I enjoy most is the security of embedded systems and IoT.</tspan></text>
+<text x="24" y="522" xml:space="preserve"><tspan fill="#a6adc8">What I enjoy most is cybersecurity, especially in embedded systems and IoT,</tspan></text>
+<text x="24" y="544" xml:space="preserve"><tspan fill="#a6adc8">along with Linux systems, networks and, lately, building with AI agents.</tspan></text>
+<text x="24" y="566" xml:space="preserve"><tspan fill="#a6adc8">Always looking for the next thing to take apart and understand.</tspan></text>
 </svg>
