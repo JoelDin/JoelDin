@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="900" height="320" viewBox="0 0 900 320" font-family="'JetBrains Mono','Fira Code','Cascadia Code',SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="15">
+<defs>
+<style>.cur{animation:b 1.1s steps(1) infinite}@keyframes b{50%{opacity:0}}</style></defs>
+<rect x="0.5" y="0.5" width="899" height="319" rx="12" fill="#1e1e2e" stroke="#313244"/>
+<path d="M0.5 12.5 a12 12 0 0 1 12 -12 h875 a12 12 0 0 1 12 12 v24 h-899 z" fill="#181825"/>
+<circle cx="22" cy="19" r="6" fill="#f38ba8"/><circle cx="42" cy="19" r="6" fill="#f9e2af"/><circle cx="62" cy="19" r="6" fill="#a6e3a1"/>
+<text x="450.0" y="24" text-anchor="middle" font-size="13" fill="#6c7086">~/projects/padel-analisis</text>
+<text x="24" y="64" xml:space="preserve" font-weight="600"><tspan fill="#89b4fa">~/projects/padel-analisis </tspan><tspan fill="#a6e3a1">❯ </tspan><tspan fill="#cdd6f4">cat README.md</tspan></text>
+<text x="24" y="96" xml:space="preserve" font-weight="700"><tspan fill="#6c7086"># </tspan><tspan fill="#f9e2af">Automatic padel match analysis</tspan></text>
+<text x="24" y="124" xml:space="preserve"><tspan fill="#cdd6f4">From a match video it cuts out only the</tspan></text>
+<text x="24" y="146" xml:space="preserve"><tspan fill="#cdd6f4">points, keeps the score (self-correcting with</tspan></text>
+<text x="24" y="168" xml:space="preserve"><tspan fill="#cdd6f4">the rules of padel) and computes per-player</tspan></text>
+<text x="24" y="190" xml:space="preserve"><tspan fill="#cdd6f4">stats. Combines audio, player detection and</tspan></text>
+<text x="24" y="212" xml:space="preserve"><tspan fill="#cdd6f4">ball tracking, all GPU-accelerated.</tspan></text>
+<rect x="24" y="234" width="64" height="23" rx="11" fill="#313244"/><text x="56.0" y="250" text-anchor="middle" font-size="13" fill="#94e2d5">python</text>
+<rect x="96" y="234" width="72" height="23" rx="11" fill="#313244"/><text x="132.0" y="250" text-anchor="middle" font-size="13" fill="#94e2d5">pytorch</text>
+<rect x="176" y="234" width="64" height="23" rx="11" fill="#313244"/><text x="208.0" y="250" text-anchor="middle" font-size="13" fill="#94e2d5">yolo11</text>
+<rect x="248" y="234" width="64" height="23" rx="11" fill="#313244"/><text x="280.0" y="250" text-anchor="middle" font-size="13" fill="#94e2d5">opencv</text>
+<rect x="320" y="234" width="64" height="23" rx="11" fill="#313244"/><text x="352.0" y="250" text-anchor="middle" font-size="13" fill="#94e2d5">ffmpeg</text>
+<rect x="392" y="234" width="72" height="23" rx="11" fill="#313244"/><text x="428.0" y="250" text-anchor="middle" font-size="13" fill="#94e2d5">fastapi</text>
+<text x="24" y="290" xml:space="preserve"><tspan fill="#a6e3a1">→ </tspan><tspan fill="#89b4fa">github.com/JoelDin/padel-analisis</tspan></text>
+<rect x="515" y="63" width="362" height="122" rx="8" fill="none" stroke="#313244"/>
+<svg x="516" y="64" width="360" height="120" viewBox="0 0 900 300" preserveAspectRatio="xMidYMid meet">
+  <rect width="900" height="300" rx="16" fill="#0E1116"/>
+  <defs>
+    <marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#8A93A0"/>
+    </marker>
+  </defs>
+  <g stroke="#8A93A0" stroke-width="2.5" fill="none" marker-end="url(#a)">
+    <path d="M150 150 H180 L200 70 H222"/><path d="M150 150 H222"/><path d="M150 150 H180 L200 230 H222"/>
+    <path d="M412 70 H440 L460 150 H482"/><path d="M412 150 H482"/>    <path d="M642 150 H682"/>
+  </g>
+  <path d="M412 230 H440 L460 150" stroke="#8A93A0" stroke-width="2.5" fill="none"/>
+  <!-- entrada -->
+  <rect x="20" y="110" width="130" height="80" rx="12" fill="#1A2029" stroke="#2B3340" stroke-width="2"/>
+  <text x="85" y="145" text-anchor="middle" font-size="16" font-weight="700" fill="#FFFFFF">Match</text>
+  <text x="85" y="167" text-anchor="middle" font-size="16" font-weight="700" fill="#FFFFFF">video</text>
+  <!-- percepción -->
+  <g font-size="15">
+    <rect x="225" y="40" width="187" height="60" rx="12" fill="#1A2029" stroke="#41BDF5" stroke-width="2"/>
+    <text x="318" y="66" text-anchor="middle" font-weight="700" fill="#FFFFFF">Audio</text>
+    <text x="318" y="87" text-anchor="middle" fill="#B8BEC7">racket hits</text>
+    <rect x="225" y="120" width="187" height="60" rx="12" fill="#1A2029" stroke="#41BDF5" stroke-width="2"/>
+    <text x="318" y="146" text-anchor="middle" font-weight="700" fill="#FFFFFF">Players</text>
+    <text x="318" y="167" text-anchor="middle" fill="#B8BEC7">YOLO11-pose · metres</text>
+    <rect x="225" y="200" width="187" height="60" rx="12" fill="#1A2029" stroke="#41BDF5" stroke-width="2"/>
+    <text x="318" y="226" text-anchor="middle" font-weight="700" fill="#FFFFFF">Ball</text>
+    <text x="318" y="247" text-anchor="middle" fill="#B8BEC7">TrackNet-style net</text>
+  </g>
+  <!-- decisión -->
+  <rect x="485" y="105" width="157" height="90" rx="12" fill="#1A2029" stroke="#F5B841" stroke-width="2"/>
+  <text x="563" y="137" text-anchor="middle" font-size="16" font-weight="700" fill="#FFFFFF">Points &amp;</text>
+  <text x="563" y="158" text-anchor="middle" font-size="16" font-weight="700" fill="#FFFFFF">score</text>
+  <text x="563" y="180" text-anchor="middle" font-size="13" fill="#B8BEC7">padel rules</text>
+  <!-- salida -->
+  <rect x="685" y="80" width="195" height="140" rx="12" fill="#3D2E0F" stroke="#F5B841" stroke-width="2"/>
+  <text x="782" y="118" text-anchor="middle" font-size="16" font-weight="700" fill="#F5B841">Output</text>
+  <g font-size="14" fill="#F2F4F7">
+    <text x="705" y="148">▸ video with only points</text>
+    <text x="705" y="172">▸ score overlay</text>
+    <text x="705" y="196">▸ stats + PDF report</text>
+  </g>
+</svg>
+</svg>
