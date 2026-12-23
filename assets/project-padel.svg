@@ -6,7 +6,7 @@
 <circle cx="22" cy="19" r="6" fill="#f38ba8"/><circle cx="42" cy="19" r="6" fill="#f9e2af"/><circle cx="62" cy="19" r="6" fill="#a6e3a1"/>
 <text x="450.0" y="24" text-anchor="middle" font-size="13" fill="#6c7086">~/projects/padel-analisis</text>
 <text x="24" y="64" xml:space="preserve" font-weight="600"><tspan fill="#89b4fa">~/projects/padel-analisis </tspan><tspan fill="#a6e3a1">❯ </tspan><tspan fill="#cdd6f4">cat README.md</tspan></text>
-<text x="24" y="96" xml:space="preserve" font-weight="700"><tspan fill="#6c7086"># </tspan><tspan fill="#f9e2af">Automatic padel match analysis</tspan></text>
+<text x="24" y="96" xml:space="preserve" font-weight="700"><tspan fill="#6c7086"># </tspan><tspan fill="#f9e2af">Automatic padel match analysis [in development]</tspan></text>
 <text x="24" y="124" xml:space="preserve"><tspan fill="#cdd6f4">From a match video it cuts out only the</tspan></text>
 <text x="24" y="146" xml:space="preserve"><tspan fill="#cdd6f4">points, keeps the score (self-correcting with</tspan></text>
 <text x="24" y="168" xml:space="preserve"><tspan fill="#cdd6f4">the rules of padel) and computes per-player</tspan></text>
